@@ -1,6 +1,6 @@
 ---
 title: "Exploring LLMs Locally"
-date: 2026-05-08
+date: 2026-05-10
 draft: false
 tags: ["llms", "ollama", "local-ai", "rag", "gemma"]
 categories: ["AI"]
