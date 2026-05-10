@@ -1,4 +1,4 @@
-baseURL = 'https://sreehariv-code.github.io/'
+baseURL = 'https://blog.sreehari.co/'
 locale = 'en-us'
 title = 'My SpaceS'
 theme = 'PaperMod'
